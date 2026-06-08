@@ -1,0 +1,1 @@
+[[../../../../.obsidian/plugins/dataview/dataview-PIINFO]]

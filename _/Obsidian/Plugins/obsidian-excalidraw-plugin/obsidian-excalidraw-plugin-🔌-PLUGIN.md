@@ -1,0 +1,1 @@
+[[../../../../.obsidian/plugins/obsidian-excalidraw-plugin/obsidian-excalidraw-plugin-PIINFO]]

@@ -1,0 +1,1 @@
+[[../../../../.obsidian/plugins/obsidian-minimal-settings/obsidian-minimal-settings-PIINFO]]

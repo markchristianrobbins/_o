@@ -1,0 +1,1 @@
+[[../../../../.obsidian/plugins/templater-obsidian/templater-obsidian-PIINFO]]

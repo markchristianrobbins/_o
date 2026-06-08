@@ -1,0 +1,1 @@
+[[../../../../.obsidian/plugins/obsidian-style-settings/obsidian-style-settings-PIINFO]]
